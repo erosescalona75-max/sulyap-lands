@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sulyap Lands Listings</title>
+<meta name="description" content="Residential lots for sale sa Silang at malapit sa Alfonso, Cavite. Pajo Residence: ₱7,500/sqm, title ready, 2 yrs zero interest. Balite 2: flood-free lots. FREE site tripping. Call/Text Ching 0939-130-5911.">
+<meta property="og:title" content="Sulyap Lands · Lots for sale sa Silang at Alfonso, Cavite">
+<meta property="og:description" content="Title-ready lots, 2 yrs zero interest, FREE site tripping. Call/Text Ching 0939-130-5911.">
+<meta property="og:image" content="img/pajo-lot.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%231c3b2e'/%3E%3Cpath d='M7 20V13l7-5 7 5v7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M12 20v-4h4v4' fill='none' stroke='%23b8895a' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none!important}
+img{max-width:100%}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1412);--ink:light-dark(#16201b,#ecf1ee);--soft:light-dark(#5c6862,#a4b1aa);--ever:light-dark(#1c3b2e,#cfe3d6);--sand:light-dark(#b8895a,#d6ab7c);--sage:light-dark(#eef2ee,#18201c);--line:light-dark(#e4e8e5,#26302b);--card:light-dark(#ffffff,#141b18);--sky1:light-dark(#f4ead9,#1a2320);--sky2:light-dark(#fbf7f0,#121916)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.06;letter-spacing:-.025em;margin:0;font-weight:800}
+a{color:inherit}
+.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.01em}
+.brand svg{width:28px;height:28px}
+.links{display:flex;gap:28px;font-weight:500;font-size:15px}
+.links a{text-decoration:none;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:10px;background:var(--ever);color:var(--bg);font:600 15px "Plus Jakarta Sans",sans-serif;text-decoration:none;white-space:nowrap;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.line:hover{border-color:var(--soft)}
+.hero{position:relative;background:linear-gradient(var(--sky1),var(--sky2));overflow:hidden}
+.hero-copy{position:relative;z-index:1;padding-bottom:0}
+.kicker{color:var(--sand);font-weight:600;font-size:15px;margin-bottom:16px}
+.hero h1{font-size:clamp(38px,6vw,68px);max-width:14ch;color:var(--ever)}
+.hero p{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:44ch;margin:20px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.scene{position:relative;height:clamp(260px,34vw,420px);margin-top:clamp(-40px,-3vw,0px)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:22px 20px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font-size:22px;font-weight:800;letter-spacing:-.02em;color:var(--ever)}
+.stats span{color:var(--soft);font-size:14px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.sec-head h2{font-size:clamp(30px,3.6vw,44px);color:var(--ever)}
+.sec-head p{color:var(--soft);margin:8px 0 0;max-width:52ch}
+.count{color:var(--soft);font-weight:500;font-size:15px}
+.feature{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.pic{position:relative;min-height:340px;background:linear-gradient(var(--sky1),var(--sky2))}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+.badge{position:absolute;top:16px;left:16px;background:var(--bg);color:var(--ever);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
+.info{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:18px}
+.info h3{font-size:clamp(28px,3vw,36px);color:var(--ever)}
+.loc{color:var(--soft);margin-top:-10px}
+.specs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 20px;margin:0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.specs dt{font-size:13px;color:var(--soft)}
+.specs dd{margin:2px 0 0;font-weight:600}
+.perks{display:flex;flex-wrap:wrap;gap:8px}
+.perk{display:inline-flex;align-items:center;gap:7px;background:var(--sage);color:var(--ever);font-weight:600;font-size:14px;padding:7px 12px;border-radius:8px;white-space:nowrap}
+.perk svg{width:14px;height:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:auto}
+.row small{display:block;color:var(--soft);font-size:13px}
+.row b{font-size:18px}
+.next{margin-top:20px;border:1px dashed var(--line);border-radius:16px;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--soft)}
+.next b{color:var(--ink)}
+.warm{background:var(--sage)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
+.step{border-top:2px solid var(--ever);padding-top:18px}
+.step::before{counter-increment:s;content:"Step " counter(s);display:block;color:var(--sand);font-weight:700;font-size:14px;margin-bottom:8px}
+.step h3{font-size:19px;letter-spacing:-.01em;margin-bottom:6px}
+.step p{color:var(--soft);margin:0;font-size:15px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.split h2{font-size:clamp(30px,3.6vw,44px);color:var(--ever);margin-bottom:16px}
+.split p{color:var(--soft);font-size:17px}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:0;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.why li{display:flex;gap:14px;align-items:flex-start;padding:16px 20px;border-top:1px solid var(--line)}
+.why li:first-child{border-top:0}
+.why svg{flex:none;width:20px;height:20px;margin-top:3px;color:var(--sand)}
+.why b{display:block}
+.why span{color:var(--soft);font-size:14px}
+.contact{background:var(--ever);color:var(--bg)}
+.contact h2{font-size:clamp(32px,4vw,48px);margin-bottom:14px}
+.contact .muted{opacity:.75}
+.phone{display:block;font-size:clamp(30px,4vw,42px);font-weight:800;letter-spacing:-.02em;white-space:nowrap;text-decoration:none;margin:4px 0 12px}
+.form{background:var(--bg);color:var(--ink);border-radius:18px;padding:clamp(22px,3vw,32px)}
+.form h3{font-size:20px;letter-spacing:-.01em;margin-bottom:4px}
+.form .hint{color:var(--soft);font-size:14px;margin:0 0 8px}
+.fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+.full{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+input,select{width:100%;font:16px "Plus Jakarta Sans",sans-serif;padding:11px 13px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input:focus,select:focus{outline:2px solid var(--sand);outline-offset:1px;border-color:transparent}
+.msg{margin-top:16px;background:var(--sage);border-radius:10px;padding:14px;white-space:pre-wrap;font-size:15px}
+.copied{font-size:14px;color:var(--soft);margin:8px 0 0}
+footer{color:var(--soft);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:860px){.feature,.split{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}.pic{min-height:260px}}
+@media(max-width:640px){.links{display:none}.steps,.fields,.specs{grid-template-columns:minmax(0,1fr)}.top .btn{padding:0 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.glow{animation:none!important}}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+.glow{animation:glow 3.5s ease-in-out infinite}
+.navr{display:flex;align-items:center;gap:8px}
+.menu{display:none;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 15px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.route{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.route li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 20px;border-top:1px solid var(--line)}
+.route li:first-child{border-top:0}
+.dot{width:14px;height:14px;border-radius:50%;border:3px solid var(--ever)}
+.route li:first-child .dot{background:var(--sand);border-color:var(--sand)}
+.route b{display:block}.route span{color:var(--soft);font-size:14px}
+.route em{font-style:normal;font-weight:700;color:var(--ever);white-space:nowrap}
+.faq{max-width:820px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px;padding:18px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--sand);font-size:24px;line-height:1;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:2px solid var(--sand);outline-offset:2px}
+.faq p{margin:0 0 20px;color:var(--soft);max-width:65ch}
+#grid{display:grid;gap:28px}
+.pic.ph{min-height:460px;background:#1c3b2e}
+.gal{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline:none}
+.gal::-webkit-scrollbar{display:none}
+.gal:focus-visible{outline:3px solid var(--sand);outline-offset:-3px}
+.gal figure{flex:0 0 100%;margin:0;position:relative;scroll-snap-align:start}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:16px;bottom:18px;max-width:55%;background:rgba(0,0,0,.55);color:#fff;font-size:13px;font-weight:600;padding:5px 10px;border-radius:8px}
+.gnav{position:absolute;right:12px;bottom:12px;display:flex;gap:6px;align-items:center}
+.gnav span{background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.gnav button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#16201b;font-size:22px;line-height:1;cursor:pointer}
+.row small+b+small{margin-top:2px}
+.calc{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);border-radius:20px;padding:clamp(22px,3vw,36px);background:var(--sage)}
+.calc h3{font-size:24px;letter-spacing:-.01em;color:var(--ever)}
+.calc .hint{color:var(--soft);margin:6px 0 4px}
+.sq{display:flex;gap:12px;align-items:center}
+.sq input[type=range]{flex:1;accent-color:var(--ever);padding:0;border:0;background:none;min-height:44px}
+.sq input[type=number]{width:110px;flex:none}
+.calc small{color:var(--soft);display:block;margin-top:12px;font-size:13px}
+.res{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 20px;align-content:center}
+.res div:first-child{grid-column:1/-1}
+.res dt{font-size:13px;color:var(--soft)}
+.res dd{margin:2px 0 0;font-weight:700;font-size:18px;white-space:nowrap}
+.res .big{font-size:clamp(32px,4vw,44px);font-weight:800;color:var(--ever);letter-spacing:-.02em}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.pic.ph{min-height:400px}}
+.mbar{display:none}
+@media(max-width:640px){.menu{display:inline-flex;align-items:center}.links.open{display:flex;flex-direction:column;gap:0;position:absolute;top:calc(68px + env(safe-area-inset-top,0px));left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,16px) 12px}.links.open a{padding:12px 0;font-size:16px}.top .navr .btn{display:none}.mbar{display:flex;gap:8px;position:fixed;bottom:0;left:0;right:0;z-index:5;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}.mbar .btn{flex:1}body{padding-bottom:70px}}
+</style>
+</head>
+<body>
+
+<div class="top"><nav class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 28 28"><rect width="28" height="28" rx="7" fill="var(--ever)"/><path d="M7 20V13l7-5 7 5v7" fill="none" stroke="var(--bg)" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 20v-4h4v4" fill="none" stroke="var(--sand)" stroke-width="2.2"/></svg>Sulyap Lands</a>
+  <div class="links" id="lk"><a href="#listings">Listings</a><a href="#tripping">Site tripping</a><a href="#location">Lokasyon</a><a href="#ofw">For OFWs</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+  <div class="navr"><button class="menu" id="mb" type="button" aria-expanded="false" aria-controls="lk">Menu</button><a class="btn" href="#contact">Book a free tour</a></div>
+</nav></div>
+
+<header class="hero" id="top">
+  <div class="band hero-copy"><div class="wrap">
+    <div class="kicker">Silang · Alfonso, Cavite</div>
+    <h1>Dito magsisimula ang inyong tahanan.</h1>
+    <p>Residential lots for sale sa malamig at tahimik na upland Cavite: title-ready na lote malapit sa Alfonso at Tagaytay, at flood-free na lote sa Silang.</p>
+    <div class="cta"><a class="btn" href="#listings">View listings</a><a class="btn line" href="#contact">Book a FREE site tripping</a></div>
+  </div></div>
+  <div class="scene"><svg id="scene" viewBox="0 0 1400 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></div>
+</header>
+
+<div class="band" style="padding-block:0"><div class="wrap stats">
+  <div><b>7–10 min</b><span>to Aguinaldo Highway</span></div>
+  <div><b>Near CALAX</b><span>easy access to Metro Manila</span></div>
+  <div><b>Flood-free</b><span>flat upland terrain</span></div>
+  <div><b>Cool climate</b><span>near Tagaytay</span></div>
+</div></div>
+
+<section class="band" id="listings"><div class="wrap">
+  <div class="sec-head"><div><h2>Available listings</h2><p>Lots na pwede mong puntahan ngayon, kasama ang FREE site tripping.</p></div><span class="count" id="count"></span></div>
+  <div id="grid"></div>
+  <div class="calc">
+    <div>
+      <h3>Compute: Pajo Residence</h3>
+      <p class="hint">₱7,500/sqm · 30% DP · 70% hulugan sa 24 months, 0% interest</p>
+      <label for="sq">Lot area (sqm)</label>
+      <div class="sq"><input type="range" id="sqr" min="364" max="500" value="364" aria-label="Lot area slider"><input type="number" id="sq" min="364" max="500" value="364"></div>
+      <small>Estimate lang ito. I-confirm kay Ching ang available lots at ang final computation.</small>
+    </div>
+    <dl class="res"><div><dt>Monthly sa loob ng 24 months</dt><dd class="big" id="rm"></dd></div><div><dt>Total contract price</dt><dd id="rt"></dd></div><div><dt>30% downpayment</dt><dd id="rd"></dd></div><div><dt>70% balance</dt><dd id="rb"></dd></div><div><dt>Interest</dt><dd>₱0</dd></div></dl>
+  </div>
+  <div class="next"><span><b>More listings coming soon.</b> Message us to be the first to know.</span><a class="btn line" href="#contact">Get updates</a></div>
+</div></section>
+
+<section class="band warm" id="tripping"><div class="wrap">
+  <div class="sec-head"><div><h2>Paano ang FREE site tripping</h2><p>Makita at malakad mo muna ang lote bago ka magdesisyon. Walang bayad ang tour.</p></div></div>
+  <div class="steps">
+    <div class="step"><h3>Mag-message o tumawag</h3><p>Call/text Ching, message our page, o mag-comment ng "BALITE".</p></div>
+    <div class="step"><h3>Pumili ng petsa</h3><p>Sabihin ang preferred date, ilan kayong sasama, at saan ang pickup area.</p></div>
+    <div class="step"><h3>Bisitahin ang lote</h3><p>Lakarin ang bagong concrete roads at makita ang ongoing development.</p></div>
+    <div class="step"><h3>Pag-usapan ang details</h3><p>Alamin ang available lots at ang aming Flexible payment terms.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="location"><div class="wrap split">
+  <div>
+    <h2>Malapit sa lahat, malayo sa ingay.</h2>
+    <p>Nasa Balite, Silang ang lote: tahimik at malamig, pero ilang minuto lang papunta sa Aguinaldo Highway. Mula doon, madali na ang CALAX papuntang Metro Manila at ang akyat sa Tagaytay.</p>
+    <div class="cta" style="margin-top:24px"><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Balite%2C+Silang%2C+Cavite" target="_blank" rel="noopener">Open in Google Maps</a></div>
+  </div>
+  <ul class="route">
+    <li><i class="dot"></i><div><b>Balite 2</b><span>Ang inyong magiging lote</span></div><em>Start</em></li>
+    <li><i class="dot"></i><div><b>Aguinaldo Highway</b><span>Main road ng Cavite</span></div><em>7–10 min</em></li>
+    <li><i class="dot"></i><div><b>CALAX</b><span>Expressway papuntang Metro Manila</span></div><em>Malapit</em></li>
+    <li><i class="dot"></i><div><b>Tagaytay</b><span>Katabi ng upland Silang</span></div><em>Malapit</em></li>
+  </ul>
+</div></section>
+
+<section class="band" id="ofw"><div class="wrap split">
+  <div>
+    <h2>Para sa pamilyang nasa abroad.</h2>
+    <p>Kahit malayo ka, pwede kang magkaroon ng lupang uuwian. Pwedeng ang kapamilya mo ang sumama sa FREE site tripping, o mag-video call tour tayo habang nasa site.</p>
+    <div class="cta" style="margin-top:24px"><a class="btn" href="#contact">Mag-schedule ng tour</a></div>
+  </div>
+  <ul class="why" id="why"></ul>
+</div></section>
+
+<section class="band warm" id="faq"><div class="wrap">
+  <div class="sec-head"><div><h2>Mga madalas itanong</h2><p>Hindi mo nakita ang sagot? Tumawag o mag-text kay Ching.</p></div></div>
+  <div class="faq">
+    <details><summary>Magkano ang lote at gaano kalaki?</summary><p>Sa Pajo Residence: ₱7,500 per sqm, at 364 hanggang 500 sqm ang lot area. 30% ang downpayment, at ang natitirang 70% ay hulugan sa 2 taon nang walang interest. Sa Balite 2, mag-message kay Ching para sa updated na presyo at lot sizes.</p></details>
+    <details><summary>Pwede bang gawing Airbnb?</summary><p>Oo, pwedeng gawing Airbnb ang lote sa Pajo Residence. Title ready na rin ito.</p></details>
+    <details><summary>May bayad ba ang site tripping?</summary><p>Wala. FREE ang site tripping. Sabihin lang ang preferred date, ilan kayong sasama, at saan kayo manggagaling.</p></details>
+    <details><summary>Pwede bang hulugan?</summary><p>Oo, may Flexible payment terms. Pag-uusapan natin ang options na bagay sa budget mo habang nasa tour o sa message.</p></details>
+    <details><summary>Sino ang sasagot sa transfer of title?</summary><p>Kasama sa offer ang FREE transfer of title.</p></details>
+    <details><summary>Bahain ba ang lugar?</summary><p>Hindi. Flat at flood-free ang lote, nasa upland na bahagi ng Silang malapit sa Tagaytay.</p></details>
+    <details><summary>Nasa abroad ako. Paano ako makakabili?</summary><p>Pwedeng ang kapamilya mo ang sumama sa FREE site tripping, o mag-video call tour tayo habang nasa site para makita mo mismo ang lote.</p></details>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap split">
+  <div>
+    <h2>Book your FREE site tripping</h2>
+    <p class="muted" style="margin:0">Call or text Ching:</p>
+    <a class="phone" href="tel:09391305911">0939-130-5911</a>
+    <p class="muted" style="margin:0">or send us a message on our Facebook Page.</p>
+    <div class="perks" style="margin-top:28px" id="perks2"></div>
+  </div>
+  <form class="form" id="f">
+    <h3>Ihanda ang iyong message</h3>
+    <p class="hint">Fill out, then copy and send to Ching.</p>
+    <div class="fields">
+      <div class="full"><label for="nm">Pangalan</label><input id="nm" required placeholder="Juan dela Cruz"></div>
+      <div class="full"><label for="lt">Aling lote ang gusto mong makita?</label><select id="lt"><option>Pajo Residence</option><option>Balite 2</option><option>Kahit alin</option></select></div>
+      <div><label for="dt">Preferred date</label><input id="dt" type="date"></div>
+      <div><label for="px">Ilan kayong sasama</label><input id="px" type="number" min="1" value="2"></div>
+      <div class="full"><label for="pu">Pickup area</label><input id="pu" placeholder="hal. Alabang, Bacoor, Dasmariñas"></div>
+    </div>
+    <button class="btn" style="margin-top:20px;width:100%">Gawin ang message</button>
+    <div class="msg" id="out" hidden></div>
+    <div class="cta" id="acts" hidden style="margin-top:10px"><button type="button" class="btn line" id="cp">Copy message</button><a class="btn line" id="sms" href="sms:09391305911">Text Ching</a></div>
+    <p class="copied" id="note" hidden></p>
+  </form>
+</div></section>
+
+<div class="mbar"><a class="btn line" href="tel:09391305911">Call Ching</a><a class="btn" href="#contact">Book a tour</a></div>
+
+<footer class="band" style="padding-block:32px"><div class="wrap"><span>© Sulyap Lands · Silang, Cavite</span><span>Call/Text Ching: 0939-130-5911</span></div></footer>
+
+<script>
+{
+const OFFERS=["FREE site tripping","FREE transfer of title","Flexible payment terms"];
+const LISTINGS=[{name:"Pajo Residence",place:"7–10 min sa Alfonso town proper at Tagaytay bypass",badge:"New listing",
+  photos:[["img/pajo-lot.jpg","Ang lote"],["img/pajo-road.jpg","Concrete barangay road"],["img/pajo-frontage.jpg","Frontage sa kalsada"]],
+  specs:[["Lot area","364–500 sqm"],["Access","Along barangay road"],["Alfonso town proper","7–10 min"],["Tagaytay bypass","7–10 min"]],
+  perks:["Title ready","Pwede Airbnb","2 yrs zero interest"],price:"₱7,500/sqm",terms:"30% DP · 70% in 2 years, 0% interest"},
+ {name:"Balite 2",place:"Balite, Silang, Cavite",badge:"Now developing",
+  photos:[["img/balite-aerial.jpg","Aerial view ng development"],["img/balite-road.jpg","Bagong kalsada at drainage"]],
+  specs:[["Type","Residential lots"],["Development","Roads & drainage underway"],["Access","7–10 min to Aguinaldo Hwy"],["Terrain","Flat, flood-free"]]}];
+const WHY=[["Malapit sa daan","About 7–10 minutes to Aguinaldo Highway, near CALAX"],["Malamig na klima","Upland Silang, katabi ng Tagaytay"],["Ligtas sa baha","Flat, flood-free terrain"],["Umuusad na development","Concrete roads, drainage at land clearing"]];
+const gal=l=>`<div class="gal" tabindex="0" aria-label="${esc(l.name)} photos">${l.photos.map(([s,c],i)=>`<figure><img src="${s}" alt="${esc(c)}"${i?' loading="lazy"':''}><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div><div class="gnav"><span>1 / ${l.photos.length}</span><button type="button" class="gp" aria-label="Previous photo">‹</button><button type="button" class="gn" aria-label="Next photo">›</button></div>`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const check='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3 3 7-7"/></svg>';
+const perks=OFFERS.map(o=>`<span class="perk">${check}${esc(o)}</span>`).join('');
+const sc=getComputedStyle(document.documentElement);
+function land(w,h,hx,hy,s){
+  const sand=sc.getPropertyValue('--sand').trim()||'#b8895a';
+  let trees='';let seed=7;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+  for(let i=0;i<14;i++){const x=r()*w,y=h*.5+r()*h*.08,k=.6+r()*.7;trees+=`<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(${k.toFixed(2)})"><rect x="-2" y="0" width="4" height="14" fill="#4a5a44"/><circle cy="-6" r="13" fill="#5f7e5c"/><circle cx="-6" cy="-2" r="9" fill="#52714f"/></g>`}
+  return `<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c29d"/><stop offset="1" stop-color="#8fae86"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f9a6b"/><stop offset="1" stop-color="#557f55"/></linearGradient>
+<radialGradient id="sun"><stop offset="0" stop-color="#f6d49a"/><stop offset="1" stop-color="#f6d49a" stop-opacity="0"/></radialGradient></defs>
+<circle cx="${w*.78}" cy="${h*.28}" r="${h*.42}" fill="url(#sun)"/><circle cx="${w*.78}" cy="${h*.28}" r="${h*.07}" fill="#f8dfae"/>
+<path d="M0 ${h*.52} C${w*.15} ${h*.4} ${w*.32} ${h*.46} ${w*.48} ${h*.5} S${w*.82} ${h*.36} ${w} ${h*.46} V${h} H0Z" fill="#c4d4b4"/>
+${trees}
+<path d="M0 ${h*.62} C${w*.25} ${h*.54} ${w*.55} ${h*.66} ${w} ${h*.58} V${h} H0Z" fill="url(#g1)"/>
+<path d="M0 ${h*.78} C${w*.3} ${h*.7} ${w*.6} ${h*.76} ${w} ${h*.72} V${h} H0Z" fill="url(#g2)"/>
+<path d="M${w*.18} ${h} C${w*.26} ${h*.86} ${w*.3} ${h*.78} ${w*.36} ${h*.7} L${w*.385} ${h*.7} C${w*.35} ${h*.8} ${w*.34} ${h*.9} ${w*.3} ${h}Z" fill="#d9dcd6"/>
+<path d="M${w*.24} ${h} C${w*.3} ${h*.88} ${w*.33} ${h*.8} ${w*.372} ${h*.71}" stroke="#fff" stroke-width="2" stroke-dasharray="10 10" fill="none"/>
+<path d="M${hx-130*s} ${hy+8*s} L${hx+150*s} ${hy-4*s} L${hx+190*s} ${hy+34*s} L${hx-100*s} ${hy+48*s}Z" fill="#7aa071" stroke="#fff" stroke-width="1.5" stroke-dasharray="6 5"/>
+<g class="glow" transform="translate(${hx} ${hy}) scale(${s})" fill="none" stroke="${sand}" stroke-width="2.6" stroke-dasharray="7 6" stroke-linejoin="round">
+<path d="M-60 20 V-30 L0 -72 L60 -30 V20 Z"/><path d="M60 -6 H112 V20 H60"/><rect x="-12" y="-6" width="24" height="26"/><rect x="-46" y="-18" width="20" height="16"/><rect x="26" y="-18" width="20" height="16"/></g>`;
+}
+document.getElementById('scene').innerHTML=land(1400,420,880,300,1.25);
+document.getElementById('count').textContent=LISTINGS.length+(LISTINGS.length===1?" listing":" listings");
+document.getElementById('grid').innerHTML=LISTINGS.map(l=>`
+<article class="feature"><div class="pic${l.photos?' ph':''}">${l.photos?gal(l):`<svg viewBox="0 0 700 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${land(700,420,420,300,1)}</svg>`}<span class="badge">${esc(l.badge)}</span></div>
+<div class="info"><h3>${esc(l.name)}</h3><div class="loc">${esc(l.place)}</div>
+<dl class="specs">${l.specs.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+<div class="perks">${l.perks?l.perks.map(o=>`<span class="perk">${check}${esc(o)}</span>`).join(''):perks}</div>
+<div class="row"><div><small>${l.terms?'Price':'Price & lot sizes'}</small><b>${esc(l.price||'Available on inquiry')}</b>${l.terms?`<small>${esc(l.terms)}</small>`:''}</div><a class="btn" href="#contact" data-lot="${esc(l.name)}">Book a tour</a></div></div></article>`).join('');
+document.getElementById('perks2').innerHTML=perks.replaceAll('class="perk"','class="perk" style="background:rgba(255,255,255,.12);color:inherit"');
+const pin='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M6.5 10l2.5 2.5 4.5-5"/></svg>';
+document.getElementById('why').innerHTML=WHY.map(([b,s])=>`<li>${pin}<div><b>${esc(b)}</b><span>${esc(s)}</span></div></li>`).join('');
+for(const g of document.querySelectorAll('.gal')){const n=g.parentElement.querySelector('.gnav'),c=n.querySelector('span'),k=g.children.length;
+  const go=d=>g.scrollBy({left:d*g.clientWidth,behavior:'smooth'});
+  n.querySelector('.gp').addEventListener('click',()=>go(-1));n.querySelector('.gn').addEventListener('click',()=>go(1));
+  g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
+  g.addEventListener('scroll',()=>{c.textContent=Math.min(k,Math.round(g.scrollLeft/g.clientWidth)+1)+' / '+k},{passive:true});}
+document.getElementById('grid').addEventListener('click',e=>{const a=e.target.closest('[data-lot]');if(a)document.getElementById('lt').value=a.dataset.lot});
+const fmt=n=>'₱'+Math.round(n).toLocaleString('en-PH'),sqr=document.getElementById('sqr'),sq=document.getElementById('sq');
+const calc=v=>{v=Math.min(500,Math.max(364,+v||364));const t=v*7500,d=t*.3,b=t-d;
+  document.getElementById('rt').textContent=fmt(t);document.getElementById('rd').textContent=fmt(d);document.getElementById('rb').textContent=fmt(b);document.getElementById('rm').textContent=fmt(b/24)};
+sqr.addEventListener('input',()=>{sq.value=sqr.value;calc(sqr.value)});
+sq.addEventListener('input',()=>{if(+sq.value>=364&&+sq.value<=500)sqr.value=sq.value;calc(sq.value)});
+sq.addEventListener('change',()=>{sq.value=Math.min(500,Math.max(364,+sq.value||364));sqr.value=sq.value;calc(sq.value)});
+calc(364);
+const mb=document.getElementById('mb'),lk=document.getElementById('lk');
+mb.addEventListener('click',()=>{const o=lk.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
+lk.addEventListener('click',e=>{if(e.target.closest('a')){lk.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.textContent='Menu'}});
+const out=document.getElementById('out'),note=document.getElementById('note');
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const d=v('dt')?new Date(v('dt')+'T00:00').toLocaleDateString('en-PH',{weekday:'short',month:'long',day:'numeric'}):'any available date';
+  out.textContent=`Hi Ching! Ako si ${v('nm')}. Gusto ko pong mag-book ng FREE site tripping sa ${v('lt')==='Kahit alin'?'Pajo Residence o Balite 2':v('lt')}.\nPreferred date: ${d}\nKasama: ${v('px')||1} pax\nPickup area: ${v('pu')||'(to follow)'}`;
+  document.getElementById('sms').href='sms:09391305911?body='+encodeURIComponent(out.textContent);
+  out.hidden=false;document.getElementById('acts').hidden=false;
+  note.textContent='I-text ito kay Ching sa 0939-130-5911 o i-send sa aming Facebook Page.';note.hidden=false;});
+document.getElementById('cp').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(out.textContent);note.textContent='Copied! I-paste at i-send kay Ching sa 0939-130-5911.'}
+  catch(err){note.textContent='Hindi ma-copy dito. Pindutin nang matagal ang message para i-copy.'}});
+}
+</script>
+</body>
+</html>
