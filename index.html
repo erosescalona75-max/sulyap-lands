@@ -1,15 +1,17 @@
 <!DOCTYPE html>
-<html lang="tl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sulyap Lands Listings</title>
-<meta name="description" content="Residential lots for sale sa Silang at malapit sa Alfonso, Cavite. Pajo Residence: ₱7,500/sqm, title ready, 2 yrs zero interest. Balite 2: flood-free lots. FREE site tripping. Call/Text Ching 0939-130-5911.">
-<meta property="og:title" content="Sulyap Lands · Lots for sale sa Silang at Alfonso, Cavite">
+<meta name="claude:search" content="An English-language real estate website for Sulyap Lands, listing residential lots for sale in Cavite. Visitors browse photo galleries, estimate monthly payments for one listing, read FAQs and prepare a site tour booking message.">
+<meta name="description" content="Residential lots for sale in Silang and near Alfonso, Cavite. Pajo Residence: ₱7,500/sqm, title ready, 2 yrs zero interest. Balite 2: flood-free lots. FREE site tripping. Call/Text Ching 0939-130-5911.">
+<meta property="og:title" content="Sulyap Lands · Lots for sale in Silang and Alfonso, Cavite">
 <meta property="og:description" content="Title-ready lots, 2 yrs zero interest, FREE site tripping. Call/Text Ching 0939-130-5911.">
-<meta property="og:image" content="img/pajo-lot.jpg">
+<meta property="og:image" content="https://erosescalona75-max.github.io/sulyap-lands/img/pajo-lot.jpg">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%231c3b2e'/%3E%3Cpath d='M7 20V13l7-5 7 5v7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M12 20v-4h4v4' fill='none' stroke='%23b8895a' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="img/logo-mark.png">
+<link rel="apple-touch-icon" href="img/logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -26,7 +28,11 @@ a{color:inherit}
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.01em}
-.brand svg{width:28px;height:28px}
+.brand .mark{width:48px;height:48px;flex:none}
+.brand .word{display:block;height:40px;width:auto}
+.brand{flex:none}
+.brand img{max-width:none}
+.flogo{display:block;width:260px;max-width:100%;height:auto;border-radius:12px;margin-bottom:16px}
 .links{display:flex;gap:28px;font-weight:500;font-size:15px}
 .links a{text-decoration:none;color:var(--soft)}
 .links a:hover{color:var(--ink)}
@@ -99,7 +105,7 @@ input:focus,select:focus{outline:2px solid var(--sand);outline-offset:1px;border
 .msg{margin-top:16px;background:var(--sage);border-radius:10px;padding:14px;white-space:pre-wrap;font-size:15px}
 .copied{font-size:14px;color:var(--soft);margin:8px 0 0}
 footer{color:var(--soft);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
 @media(max-width:860px){.feature,.split{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}.pic{min-height:260px}}
 @media(max-width:640px){.links{display:none}.steps,.fields,.specs{grid-template-columns:minmax(0,1fr)}.top .btn{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.glow{animation:none!important}}
@@ -150,24 +156,35 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.pic.ph{min-height:400px}}
 .mbar{display:none}
 @media(max-width:640px){.menu{display:inline-flex;align-items:center}.links.open{display:flex;flex-direction:column;gap:0;position:absolute;top:calc(68px + env(safe-area-inset-top,0px));left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,16px) 12px}.links.open a{padding:12px 0;font-size:16px}.top .navr .btn{display:none}.mbar{display:flex;gap:8px;position:fixed;bottom:0;left:0;right:0;z-index:5;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}.mbar .btn{flex:1}body{padding-bottom:70px}}
+.hero{background:#1c3b2e url(img/hero-poster.jpg) center/cover no-repeat;color:#fff;display:flex;align-items:center;min-height:clamp(500px,72vh,660px)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,28,19,.88),rgba(9,28,19,.62) 50%,rgba(9,28,19,.15))}
+.hero .hero-copy{width:100%;padding-bottom:clamp(48px,6vw,96px)}
+.hero h1,.hero p,.hero .kicker{color:#fff}
+.hero .btn{background:#fff;color:#1c3b2e}
+.hero .btn.line{background:rgba(0,0,0,.25);color:#fff;border-color:rgba(255,255,255,.75)}
+@media(max-width:640px){.hero::before{background:rgba(9,28,19,.68)}}
+.bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::before{z-index:1}
+.hero .hero-copy{z-index:2}
+@media(max-width:1040px){.menu{display:inline-flex;align-items:center}.links{display:none}.links.open{display:flex;flex-direction:column;gap:0;position:absolute;top:calc(68px + env(safe-area-inset-top,0px));left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,16px) 12px}.links.open a{padding:12px 0;font-size:16px}}
 </style>
 </head>
 <body>
 
 <div class="top"><nav class="wrap">
-  <a class="brand" href="#top"><svg viewBox="0 0 28 28"><rect width="28" height="28" rx="7" fill="var(--ever)"/><path d="M7 20V13l7-5 7 5v7" fill="none" stroke="var(--bg)" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 20v-4h4v4" fill="none" stroke="var(--sand)" stroke-width="2.2"/></svg>Sulyap Lands</a>
-  <div class="links" id="lk"><a href="#listings">Listings</a><a href="#tripping">Site tripping</a><a href="#location">Lokasyon</a><a href="#ofw">For OFWs</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+  <a class="brand" href="#top" aria-label="Sulyap Lands, back to top"><img class="mark" src="img/logo-mark.png" alt="" width="48" height="48"><picture><source srcset="img/logo-word-dark.png" media="(prefers-color-scheme: dark)"><img class="word" src="img/logo-word.png" alt="Sulyap Lands" width="138" height="40"></picture></a>
+  <div class="links" id="lk"><a href="#listings">Listings</a><a href="#tripping">Site tripping</a><a href="#location">Location</a><a href="#ofw">For OFWs</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
   <div class="navr"><button class="menu" id="mb" type="button" aria-expanded="false" aria-controls="lk">Menu</button><a class="btn" href="#contact">Book a free tour</a></div>
 </nav></div>
 
 <header class="hero" id="top">
+  <video class="bgv" id="bgv" src="video/hero.mp4" poster="img/hero-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
   <div class="band hero-copy"><div class="wrap">
     <div class="kicker">Silang · Alfonso, Cavite</div>
-    <h1>Dito magsisimula ang inyong tahanan.</h1>
-    <p>Residential lots for sale sa malamig at tahimik na upland Cavite: title-ready na lote malapit sa Alfonso at Tagaytay, at flood-free na lote sa Silang.</p>
-    <div class="cta"><a class="btn" href="#listings">View listings</a><a class="btn line" href="#contact">Book a FREE site tripping</a></div>
+    <h1>Let us help you find your home.</h1>
+    <p>Whether you’re starting a family, planning your retirement or coming home from abroad, we’ll help you choose the right residential lot in upland Cavite and see it before you decide.</p>
+    <div class="cta"><a class="btn" href="#listings">Find your lot</a><a class="btn line" href="#contact">Book a FREE site tripping</a></div>
   </div></div>
-  <div class="scene"><svg id="scene" viewBox="0 0 1400 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></div>
 </header>
 
 <div class="band" style="padding-block:0"><div class="wrap stats">
@@ -178,64 +195,66 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 </div></div>
 
 <section class="band" id="listings"><div class="wrap">
-  <div class="sec-head"><div><h2>Available listings</h2><p>Lots na pwede mong puntahan ngayon, kasama ang FREE site tripping.</p></div><span class="count" id="count"></span></div>
+  <div class="sec-head"><div><h2>Where will your home be?</h2><p>Lots you can visit now, with FREE site tripping.</p></div><span class="count" id="count"></span></div>
   <div id="grid"></div>
   <div class="calc">
     <div>
-      <h3>Compute: Pajo Residence</h3>
-      <p class="hint">₱7,500/sqm · 30% DP · 70% hulugan sa 24 months, 0% interest</p>
-      <label for="sq">Lot area (sqm)</label>
-      <div class="sq"><input type="range" id="sqr" min="364" max="500" value="364" aria-label="Lot area slider"><input type="number" id="sq" min="364" max="500" value="364"></div>
-      <small>Estimate lang ito. I-confirm kay Ching ang available lots at ang final computation.</small>
+      <h3>Compute: Balite 2</h3>
+      <p class="hint">Villa Cassandra IV · Inner ₱8,000/sqm · Corner ₱8,500/sqm · transfer fee included</p>
+      <label for="bt">Lot type</label><select id="bt"><option value="8000">Inner lot</option><option value="8500">Corner lot</option></select>
+      <label for="ba">Lot area (sqm)</label><input id="ba" type="number" min="150" value="150">
+      <label for="bm">Payment option</label><select id="bm"><option value="spot">Cash downpayment (10% off the downpayment)</option><option value="three">Downpayment paid over 3 months</option><option value="full">Full payment (10% off the total)</option></select>
+      <div id="byw"><label for="by">Term for the 76% balance</label><select id="by"><option value="24">2 years, 0% interest</option><option value="36">3 years, 16% interest</option><option value="60">5 years, 16% interest</option></select></div>
+      <small>This is only an estimate, based on a 150 sqm sample computation. The 10% off the cash downpayment applies within 7 days upon reservation. Please confirm available lots and the final computation with Ching.</small>
     </div>
-    <dl class="res"><div><dt>Monthly sa loob ng 24 months</dt><dd class="big" id="rm"></dd></div><div><dt>Total contract price</dt><dd id="rt"></dd></div><div><dt>30% downpayment</dt><dd id="rd"></dd></div><div><dt>70% balance</dt><dd id="rb"></dd></div><div><dt>Interest</dt><dd>₱0</dd></div></dl>
+    <dl class="res" id="br" aria-live="polite"></dl>
   </div>
   <div class="next"><span><b>More listings coming soon.</b> Message us to be the first to know.</span><a class="btn line" href="#contact">Get updates</a></div>
 </div></section>
 
 <section class="band warm" id="tripping"><div class="wrap">
-  <div class="sec-head"><div><h2>Paano ang FREE site tripping</h2><p>Makita at malakad mo muna ang lote bago ka magdesisyon. Walang bayad ang tour.</p></div></div>
+  <div class="sec-head"><div><h2>How FREE site tripping works</h2><p>See and walk the lot before you decide. The tour is free.</p></div></div>
   <div class="steps">
-    <div class="step"><h3>Mag-message o tumawag</h3><p>Call/text Ching, message our page, o mag-comment ng "BALITE".</p></div>
-    <div class="step"><h3>Pumili ng petsa</h3><p>Sabihin ang preferred date, ilan kayong sasama, at saan ang pickup area.</p></div>
-    <div class="step"><h3>Bisitahin ang lote</h3><p>Lakarin ang bagong concrete roads at makita ang ongoing development.</p></div>
-    <div class="step"><h3>Pag-usapan ang details</h3><p>Alamin ang available lots at ang aming Flexible payment terms.</p></div>
+    <div class="step"><h3>Message or call</h3><p>Call/text Ching, message our page, or comment "BALITE".</p></div>
+    <div class="step"><h3>Pick a date</h3><p>Tell us your preferred date, how many are coming, and your pickup area.</p></div>
+    <div class="step"><h3>Visit the lot</h3><p>Walk the new concrete roads and see the ongoing development.</p></div>
+    <div class="step"><h3>Discuss the details</h3><p>Learn about available lots and our flexible payment terms.</p></div>
   </div>
 </div></section>
 
 <section class="band" id="location"><div class="wrap split">
   <div>
-    <h2>Malapit sa lahat, malayo sa ingay.</h2>
-    <p>Nasa Balite, Silang ang lote: tahimik at malamig, pero ilang minuto lang papunta sa Aguinaldo Highway. Mula doon, madali na ang CALAX papuntang Metro Manila at ang akyat sa Tagaytay.</p>
+    <h2>Close to everything, away from the noise.</h2>
+    <p>The lot is in Balite, Silang: quiet and cool, yet only minutes from Aguinaldo Highway. From there, it is easy to take CALAX to Metro Manila or head up to Tagaytay.</p>
     <div class="cta" style="margin-top:24px"><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Balite%2C+Silang%2C+Cavite" target="_blank" rel="noopener">Open in Google Maps</a></div>
   </div>
   <ul class="route">
-    <li><i class="dot"></i><div><b>Balite 2</b><span>Ang inyong magiging lote</span></div><em>Start</em></li>
-    <li><i class="dot"></i><div><b>Aguinaldo Highway</b><span>Main road ng Cavite</span></div><em>7–10 min</em></li>
-    <li><i class="dot"></i><div><b>CALAX</b><span>Expressway papuntang Metro Manila</span></div><em>Malapit</em></li>
-    <li><i class="dot"></i><div><b>Tagaytay</b><span>Katabi ng upland Silang</span></div><em>Malapit</em></li>
+    <li><i class="dot"></i><div><b>Balite 2</b><span>Your future lot</span></div><em>Start</em></li>
+    <li><i class="dot"></i><div><b>Aguinaldo Highway</b><span>Cavite’s main road</span></div><em>7–10 min</em></li>
+    <li><i class="dot"></i><div><b>CALAX</b><span>Expressway to Metro Manila</span></div><em>Nearby</em></li>
+    <li><i class="dot"></i><div><b>Tagaytay</b><span>Next to upland Silang</span></div><em>Nearby</em></li>
   </ul>
 </div></section>
 
 <section class="band" id="ofw"><div class="wrap split">
   <div>
-    <h2>Para sa pamilyang nasa abroad.</h2>
-    <p>Kahit malayo ka, pwede kang magkaroon ng lupang uuwian. Pwedeng ang kapamilya mo ang sumama sa FREE site tripping, o mag-video call tour tayo habang nasa site.</p>
-    <div class="cta" style="margin-top:24px"><a class="btn" href="#contact">Mag-schedule ng tour</a></div>
+    <h2>For families abroad.</h2>
+    <p>Even from far away, you can own land to come home to. A family member can join the FREE site tripping for you, or we can do a video call tour from the site.</p>
+    <div class="cta" style="margin-top:24px"><a class="btn" href="#contact">Schedule a tour</a></div>
   </div>
   <ul class="why" id="why"></ul>
 </div></section>
 
 <section class="band warm" id="faq"><div class="wrap">
-  <div class="sec-head"><div><h2>Mga madalas itanong</h2><p>Hindi mo nakita ang sagot? Tumawag o mag-text kay Ching.</p></div></div>
+  <div class="sec-head"><div><h2>Frequently asked questions</h2><p>Can’t find your answer? Call or text Ching.</p></div></div>
   <div class="faq">
-    <details><summary>Magkano ang lote at gaano kalaki?</summary><p>Sa Pajo Residence: ₱7,500 per sqm, at 364 hanggang 500 sqm ang lot area. 30% ang downpayment, at ang natitirang 70% ay hulugan sa 2 taon nang walang interest. Sa Balite 2, mag-message kay Ching para sa updated na presyo at lot sizes.</p></details>
-    <details><summary>Pwede bang gawing Airbnb?</summary><p>Oo, pwedeng gawing Airbnb ang lote sa Pajo Residence. Title ready na rin ito.</p></details>
-    <details><summary>May bayad ba ang site tripping?</summary><p>Wala. FREE ang site tripping. Sabihin lang ang preferred date, ilan kayong sasama, at saan kayo manggagaling.</p></details>
-    <details><summary>Pwede bang hulugan?</summary><p>Oo, may Flexible payment terms. Pag-uusapan natin ang options na bagay sa budget mo habang nasa tour o sa message.</p></details>
-    <details><summary>Sino ang sasagot sa transfer of title?</summary><p>Kasama sa offer ang FREE transfer of title.</p></details>
-    <details><summary>Bahain ba ang lugar?</summary><p>Hindi. Flat at flood-free ang lote, nasa upland na bahagi ng Silang malapit sa Tagaytay.</p></details>
-    <details><summary>Nasa abroad ako. Paano ako makakabili?</summary><p>Pwedeng ang kapamilya mo ang sumama sa FREE site tripping, o mag-video call tour tayo habang nasa site para makita mo mismo ang lote.</p></details>
+    <details><summary>How much are the lots and how big are they?</summary><p>Pajo Residence: ₱7,500 per sqm, with lot areas from 364 to 500 sqm. The downpayment is 30%, and the remaining 70% is payable over 2 years with no interest. Balite 2: ₱8,000 per sqm for an inner lot and ₱8,500 for a corner lot (sample: 150 sqm). The downpayment is 24%, and the 76% balance is payable over 2 years (0% interest) or 3 or 5 years (16% interest). Buho: ₱12,000 per sqm, with a minimum lot area of 150 sqm (starts at ₱1,800,000).</p></details>
+    <details><summary>Can I use the lot for Airbnb?</summary><p>Yes, lots in Pajo Residence can be used for Airbnb. They are also title ready.</p></details>
+    <details><summary>Is there a fee for site tripping?</summary><p>No, site tripping is FREE. Just tell us your preferred date, how many are coming, and where you are coming from.</p></details>
+    <details><summary>Can I pay in installments?</summary><p>Yes, there are flexible payment terms. We can discuss options that fit your budget during the tour or by message.</p></details>
+    <details><summary>Who pays for the transfer of title?</summary><p>FREE transfer of title is included in the offer.</p></details>
+    <details><summary>Does the area flood?</summary><p>No. The lot is flat and flood-free, in upland Silang near Tagaytay.</p></details>
+    <details><summary>I’m abroad. How can I buy?</summary><p>A family member can join the FREE site tripping, or we can do a video call tour from the site so you can see the lot yourself.</p></details>
   </div>
 </div></section>
 
@@ -248,16 +267,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <div class="perks" style="margin-top:28px" id="perks2"></div>
   </div>
   <form class="form" id="f">
-    <h3>Ihanda ang iyong message</h3>
+    <h3>Prepare your message</h3>
     <p class="hint">Fill out, then copy and send to Ching.</p>
     <div class="fields">
-      <div class="full"><label for="nm">Pangalan</label><input id="nm" required placeholder="Juan dela Cruz"></div>
-      <div class="full"><label for="lt">Aling lote ang gusto mong makita?</label><select id="lt"><option>Pajo Residence</option><option>Balite 2</option><option>Kahit alin</option></select></div>
+      <div class="full"><label for="nm">Name</label><input id="nm" required placeholder="Juan dela Cruz"></div>
+      <div class="full"><label for="lt">Which lot would you like to see?</label><select id="lt"><option>Pajo Residence</option><option>Balite 2</option><option>Buho</option><option>Any of them</option></select></div>
       <div><label for="dt">Preferred date</label><input id="dt" type="date"></div>
-      <div><label for="px">Ilan kayong sasama</label><input id="px" type="number" min="1" value="2"></div>
-      <div class="full"><label for="pu">Pickup area</label><input id="pu" placeholder="hal. Alabang, Bacoor, Dasmariñas"></div>
+      <div><label for="px">How many are coming</label><input id="px" type="number" min="1" value="2"></div>
+      <div class="full"><label for="pu">Pickup area</label><input id="pu" placeholder="e.g. Alabang, Bacoor, Dasmariñas"></div>
     </div>
-    <button class="btn" style="margin-top:20px;width:100%">Gawin ang message</button>
+    <button class="btn" style="margin-top:20px;width:100%">Create message</button>
     <div class="msg" id="out" hidden></div>
     <div class="cta" id="acts" hidden style="margin-top:10px"><button type="button" class="btn line" id="cp">Copy message</button><a class="btn line" id="sms" href="sms:09391305911">Text Ching</a></div>
     <p class="copied" id="note" hidden></p>
@@ -266,19 +285,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 <div class="mbar"><a class="btn line" href="tel:09391305911">Call Ching</a><a class="btn" href="#contact">Book a tour</a></div>
 
-<footer class="band" style="padding-block:32px"><div class="wrap"><span>© Sulyap Lands · Silang, Cavite</span><span>Call/Text Ching: 0939-130-5911</span></div></footer>
+<footer class="band" style="padding-block:32px"><div class="wrap"><img class="flogo" src="img/logo-full.png" alt="Sulyap Lands. Take a look. Find your ground." width="811" height="306"><span>© Sulyap Lands · Silang, Cavite</span><span>Call/Text Ching: 0939-130-5911</span></div></footer>
 
 <script>
 {
+const bv=document.getElementById('bgv');
+bv.muted=true;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)bv.play().catch(()=>{});
 const OFFERS=["FREE site tripping","FREE transfer of title","Flexible payment terms"];
-const LISTINGS=[{name:"Pajo Residence",place:"7–10 min sa Alfonso town proper at Tagaytay bypass",badge:"New listing",
-  photos:[["img/pajo-lot.jpg","Ang lote"],["img/pajo-road.jpg","Concrete barangay road"],["img/pajo-frontage.jpg","Frontage sa kalsada"]],
+const LISTINGS=[{name:"Pajo Residence",place:"7–10 min to Alfonso town proper and Tagaytay bypass",badge:"New listing",
+  photos:[["img/pajo-lot.jpg","The lot"],["img/pajo-road.jpg","Concrete barangay road"],["img/pajo-frontage.jpg","Road frontage"]],
   specs:[["Lot area","364–500 sqm"],["Access","Along barangay road"],["Alfonso town proper","7–10 min"],["Tagaytay bypass","7–10 min"]],
-  perks:["Title ready","Pwede Airbnb","2 yrs zero interest"],price:"₱7,500/sqm",terms:"30% DP · 70% in 2 years, 0% interest"},
- {name:"Balite 2",place:"Balite, Silang, Cavite",badge:"Now developing",
-  photos:[["img/balite-aerial.jpg","Aerial view ng development"],["img/balite-road.jpg","Bagong kalsada at drainage"]],
-  specs:[["Type","Residential lots"],["Development","Roads & drainage underway"],["Access","7–10 min to Aguinaldo Hwy"],["Terrain","Flat, flood-free"]]}];
-const WHY=[["Malapit sa daan","About 7–10 minutes to Aguinaldo Highway, near CALAX"],["Malamig na klima","Upland Silang, katabi ng Tagaytay"],["Ligtas sa baha","Flat, flood-free terrain"],["Umuusad na development","Concrete roads, drainage at land clearing"]];
+  perks:["Title ready","Airbnb allowed","2 yrs zero interest"],price:"₱7,500/sqm",terms:"30% DP · 70% in 2 years, 0% interest"},
+ {name:"Balite 2",place:"Villa Cassandra IV, Brgy. Balite II, Silang",badge:"Now developing",
+  photos:[["img/balite-aerial.jpg","Aerial view of the development"],["img/balite-road.jpg","New road and drainage"]],
+  specs:[["Type","Residential lots"],["Development","Roads & drainage underway"],["Access","7–10 min to Aguinaldo Hwy"],["Terrain","Flat, flood-free"],["Lot area","150 sqm (sample)"]],
+  perks:["Transfer fee included","2 yrs zero interest","FREE site tripping"],price:"₱8,000/sqm inner · ₱8,500 corner",terms:"24% DP · 76% in 2, 3 or 5 years"},
+ {name:"Buho",place:"Message Ching for the exact location",badge:"Now developing",
+  photos:[["img/buho1.jpg","Large tree and newly cleared road"],["img/buho.jpg","Ongoing land clearing"],["img/buho-1.jpg","Green surroundings"]],
+  specs:[["Development","Land clearing underway"],["Minimum lot area","150 sqm"]],
+  price:"₱12,000/sqm",terms:"Starts at ₱1,800,000 for 150 sqm",
+  perks:["FREE site tripping"]}];
+const WHY=[["Near main roads","About 7–10 minutes to Aguinaldo Highway, near CALAX"],["Cool climate","Upland Silang, next to Tagaytay"],["Safe from floods","Flat, flood-free terrain"],["Development in progress","Concrete roads, drainage and land clearing"]];
 const gal=l=>`<div class="gal" tabindex="0" aria-label="${esc(l.name)} photos">${l.photos.map(([s,c],i)=>`<figure><img src="${s}" alt="${esc(c)}"${i?' loading="lazy"':''}><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div><div class="gnav"><span>1 / ${l.photos.length}</span><button type="button" class="gp" aria-label="Previous photo">‹</button><button type="button" class="gn" aria-label="Next photo">›</button></div>`;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const check='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3 3 7-7"/></svg>';
@@ -302,7 +330,6 @@ ${trees}
 <g class="glow" transform="translate(${hx} ${hy}) scale(${s})" fill="none" stroke="${sand}" stroke-width="2.6" stroke-dasharray="7 6" stroke-linejoin="round">
 <path d="M-60 20 V-30 L0 -72 L60 -30 V20 Z"/><path d="M60 -6 H112 V20 H60"/><rect x="-12" y="-6" width="24" height="26"/><rect x="-46" y="-18" width="20" height="16"/><rect x="26" y="-18" width="20" height="16"/></g>`;
 }
-document.getElementById('scene').innerHTML=land(1400,420,880,300,1.25);
 document.getElementById('count').textContent=LISTINGS.length+(LISTINGS.length===1?" listing":" listings");
 document.getElementById('grid').innerHTML=LISTINGS.map(l=>`
 <article class="feature"><div class="pic${l.photos?' ph':''}">${l.photos?gal(l):`<svg viewBox="0 0 700 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${land(700,420,420,300,1)}</svg>`}<span class="badge">${esc(l.badge)}</span></div>
@@ -319,13 +346,20 @@ for(const g of document.querySelectorAll('.gal')){const n=g.parentElement.queryS
   g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
   g.addEventListener('scroll',()=>{c.textContent=Math.min(k,Math.round(g.scrollLeft/g.clientWidth)+1)+' / '+k},{passive:true});}
 document.getElementById('grid').addEventListener('click',e=>{const a=e.target.closest('[data-lot]');if(a)document.getElementById('lt').value=a.dataset.lot});
-const fmt=n=>'₱'+Math.round(n).toLocaleString('en-PH'),sqr=document.getElementById('sqr'),sq=document.getElementById('sq');
-const calc=v=>{v=Math.min(500,Math.max(364,+v||364));const t=v*7500,d=t*.3,b=t-d;
-  document.getElementById('rt').textContent=fmt(t);document.getElementById('rd').textContent=fmt(d);document.getElementById('rb').textContent=fmt(b);document.getElementById('rm').textContent=fmt(b/24)};
-sqr.addEventListener('input',()=>{sq.value=sqr.value;calc(sqr.value)});
-sq.addEventListener('input',()=>{if(+sq.value>=364&&+sq.value<=500)sqr.value=sq.value;calc(sq.value)});
-sq.addEventListener('change',()=>{sq.value=Math.min(500,Math.max(364,+sq.value||364));sqr.value=sq.value;calc(sq.value)});
-calc(364);
+function balite(rate,area,mode,months){
+  const t=area*rate,dp=t*.24,bal=t-dp,R=10000,f={24:1/24,36:.03516,60:.02432}[months];
+  const P=n=>'₱'+n.toLocaleString('en-PH',{minimumFractionDigits:2,maximumFractionDigits:2});
+  if(mode==='full')return [['Net total contract price',P(t*.9)],['Total contract price',P(t)],['10% discount',P(t*.1)]];
+  const head=[['Total contract price',P(t)],['24% downpayment',P(dp)],['Reservation (deducted from DP)',P(R)]];
+  const dpRows=mode==='spot'?[['10% discount on DP',P(dp*.1)],['Net downpayment',P(dp*.9-R)]]:[['Net downpayment',P(dp-R)],['Monthly DP (3 months)',P((dp-R)/3)]];
+  return [['Monthly for '+months+' months',P(bal*f)],...head,...dpRows,['76% balance',P(bal)]];
+}
+const $=id=>document.getElementById(id);
+const bcalc=()=>{const m=$('bm').value;$('byw').hidden=m==='full';
+  $('br').innerHTML=balite(+$('bt').value,Math.max(150,+$('ba').value||150),m,+$('by').value).map(([k,v],i)=>`<div><dt>${k}</dt><dd${i?'':' class="big"'}>${v}</dd></div>`).join('')};
+['bt','ba','bm','by'].forEach(i=>$(i).addEventListener('input',bcalc));
+$('ba').addEventListener('change',()=>{$('ba').value=Math.max(150,+$('ba').value||150);bcalc()});
+bcalc();
 const mb=document.getElementById('mb'),lk=document.getElementById('lk');
 mb.addEventListener('click',()=>{const o=lk.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
 lk.addEventListener('click',e=>{if(e.target.closest('a')){lk.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.textContent='Menu'}});
@@ -333,13 +367,13 @@ const out=document.getElementById('out'),note=document.getElementById('note');
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
   const v=id=>document.getElementById(id).value.trim();
   const d=v('dt')?new Date(v('dt')+'T00:00').toLocaleDateString('en-PH',{weekday:'short',month:'long',day:'numeric'}):'any available date';
-  out.textContent=`Hi Ching! Ako si ${v('nm')}. Gusto ko pong mag-book ng FREE site tripping sa ${v('lt')==='Kahit alin'?'Pajo Residence o Balite 2':v('lt')}.\nPreferred date: ${d}\nKasama: ${v('px')||1} pax\nPickup area: ${v('pu')||'(to follow)'}`;
+  out.textContent=`Hi Ching! I’m ${v('nm')}. I’d like to book a FREE site tripping to ${v('lt')==='Any of them'?'Pajo Residence, Balite 2, or Buho':v('lt')}.\nPreferred date: ${d}\nGuests: ${v('px')||1}\nPickup area: ${v('pu')||'(to follow)'}`;
   document.getElementById('sms').href='sms:09391305911?body='+encodeURIComponent(out.textContent);
   out.hidden=false;document.getElementById('acts').hidden=false;
-  note.textContent='I-text ito kay Ching sa 0939-130-5911 o i-send sa aming Facebook Page.';note.hidden=false;});
+  note.textContent='Text this to Ching at 0939-130-5911 or send it to our Facebook Page.';note.hidden=false;});
 document.getElementById('cp').addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText(out.textContent);note.textContent='Copied! I-paste at i-send kay Ching sa 0939-130-5911.'}
-  catch(err){note.textContent='Hindi ma-copy dito. Pindutin nang matagal ang message para i-copy.'}});
+  try{await navigator.clipboard.writeText(out.textContent);note.textContent='Copied! Paste and send it to Ching at 0939-130-5911.'}
+  catch(err){note.textContent='Couldn’t copy here. Press and hold the message to copy it.'}});
 }
 </script>
 </body>
